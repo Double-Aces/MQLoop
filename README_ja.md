@@ -26,15 +26,15 @@ MQLoopはコンパイル修正ループを提供します。LLMがMQL5コード�
 ## セットアップ
 
 ### 0. ファイル配置
-MQLoop.py
-mqloop_rules.md
-mqloop_config.json
-sound.mp3 (mqloop_config.json内で指定した音声ファイル)
+- MQLoop.py
+- mqloop_rules.md
+- mqloop_config.json
+- sound.mp3 (mqloop_config.json内で指定した音声ファイル)
 
 を、全て同一ディレクトリ内に配置してください。
 
-mqloop_rules.md
-sound.mp3
+- mqloop_rules.md
+- sound.mp3
 は無くても動作します。
 
 ### 1. `mqloop_config.json` の設定

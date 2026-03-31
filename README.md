@@ -29,13 +29,13 @@ MQLoop provides a compile-fix loop: your LLM generates MQL5 code, MQLoop compile
 
 Place all files in the same directory:
 
-MQLoop.py
-mqloop_rules.md
-mqloop_config.json
-sound.mp3 (sound file specified in mqloop_config.json)
+- MQLoop.py
+- mqloop_rules.md
+- mqloop_config.json
+- sound.mp3 (sound file specified in mqloop_config.json)
 
-mqloop_rules.md
-sound.mp3
+- mqloop_rules.md
+- sound.mp3
 are optional — the server works without them.
 
 ### 1. Configure `mqloop_config.json`
